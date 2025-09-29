@@ -3,7 +3,7 @@ from django.shortcuts import render
 
 import requests
 
-API_KEY = "465ed1420887bb2bc683ce81db06bf64"
+API_KEY = "YOUR KEY HERE"
 
 def main(request):
     if request.method=="POST":
